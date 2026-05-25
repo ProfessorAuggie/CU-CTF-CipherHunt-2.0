@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  transition: all 0.3s ease;
+}
+
+section {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+#countdown div {
+  text-align: center;
+}
